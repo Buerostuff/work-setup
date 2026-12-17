@@ -50,6 +50,7 @@ nav:
       - Quick Start: chezmoi-quickstart.md
       - Reference: chezmoi.md
   - Docker: docker-setup.md
+  - Docker Engine in WSL2: docker-engine-wsl.md
   - Azure CLI: azure-cli.md
   - Terminal: terminal-setup.md
   - Fonts: fonts.md

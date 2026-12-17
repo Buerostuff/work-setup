@@ -12,6 +12,7 @@ Personal dev environment documentation.
 | [Dotfiles Quick Start](chezmoi-quickstart.md) | New machine in 7 steps, daily use |
 | [Dotfiles Reference](chezmoi.md) | How the chezmoi setup works |
 | [Docker](docker-setup.md) | Installation & VDI setup |
+| [Docker Engine in WSL2](docker-engine-wsl.md) | Docker without Docker Desktop |
 | [Azure CLI](azure-cli.md) | Installation |
 | [Terminal](terminal-setup.md) | Starship setup |
 | [Fonts](fonts.md) | Nerd fonts |
