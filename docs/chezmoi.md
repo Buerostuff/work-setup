@@ -97,7 +97,7 @@ dotfiles/
 ├── README.md                             # not placed in home
 ├── AppData/Roaming/Code/User/            # VS Code keybindings + snippets
 ├── dot_config/
-│   ├── opencode/  AGENTS.md.tmpl, opencode.jsonc.tmpl, skill/
+│   ├── opencode/  AGENTS.md.tmpl, opencode.jsonc.tmpl, skill/ (windows-eperm-node-modules, deploy-security-check)
 │   ├── powershell/Microsoft.PowerShell_profile.ps1.tmpl
 │   ├── lintalist/ Settings.ini, *.ini, bundles/, local/
 │   └── starship.toml
